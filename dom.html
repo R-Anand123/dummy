@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body>
+    <h1 id="myh1">DOM Manipulation</h1>
+    <script>
+        let ele=document.getElementById("myh1")
+        //displaying elements
+        console.log("Entire element",ele);
+        console.log("content of element",ele.textContent);
+        //update the content
+        ele.textContent=" new content "
+        ele.innerHTML="<u> new content </u>"
+    </script>
+</body>
+</html>
+<!-- defenition of dom -->
+ <!-- It is the standard created by w3c,it is a tree like structure -->
